@@ -47,6 +47,7 @@ Se conserva el diseño responsive, las cinco páginas HTML y los componentes de 
   - `contacto.html`
 - `css/`
   - `style.css`
+  - `style.css.map`
 - `scss/`
   - `main.scss`
   - `utilities/`
@@ -62,6 +63,9 @@ Se conserva el diseño responsive, las cinco páginas HTML y los componentes de 
   - `components/`
     - `_buttons.scss`
     - `_cards.scss`
+    - `_accordion.scss`
+    - `_carousel.scss`
+    - `_formulario.scss`
 - `img/`
   - Imágenes del proyecto.
 - `README.md`
