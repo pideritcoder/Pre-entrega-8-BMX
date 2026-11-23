@@ -1,15 +1,6 @@
-
-/* Tipografía del proyecto BMX */
-
 @use "../utilities/variables";
-
-/* Títulos principales */
-h1 {
+h1, h2, h3 {
     color: variables.$color-fondo;
     font-weight: 700;
 }
-
-/* Párrafos */
-p {
-    line-height: variables.$interlineado;
-}
+p { line-height: variables.$interlineado; }

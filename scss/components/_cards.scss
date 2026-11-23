@@ -1,21 +1,10 @@
-
-/* Tarjetas del proyecto BMX */
-
 @use "../utilities/variables";
-
-/* Tarjetas de contenido */
 .card {
-    background-color: variables.$color-blanco;
-    color: variables.$color-texto;
-
-    /* Títulos de las tarjetas */
+    border: 1px solid variables.$color-borde-card;
+    transition: transform 0.3s ease;
+    &:hover { transform: translateY(-5px); }
     &-title {
         color: variables.$color-fondo;
         font-weight: 700;
-    }
-
-    /* Textos de las tarjetas */
-    &-text {
-        line-height: variables.$interlineado;
     }
 }

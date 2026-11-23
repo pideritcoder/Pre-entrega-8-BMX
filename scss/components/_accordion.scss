@@ -1,0 +1,11 @@
+@use "../utilities/variables";
+.accordion-button {
+    &:not(.collapsed) {
+        background-color: variables.$color-acordeon-activo;
+        color: variables.$color-fondo;
+    }
+    &:focus {
+        border-color: variables.$color-acento;
+        box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
+    }
+}

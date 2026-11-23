@@ -1,20 +1,13 @@
-
-/* Entrega 7 - Arquitectura SCSS */
-/* Proyecto BMX - Libertad sobre ruedas */
-
-/* Utilidades */
+/* Entrega 7 - Arquitectura SCSS | BMX */
 @use "utilities/variables";
 @use "utilities/mixins";
-
-/* Estilos generales */
 @use "base/tipografia";
 @use "base/base";
-
-/* Estructura del sitio */
 @use "layout/header";
 @use "layout/nav";
 @use "layout/footer";
-
-/* Componentes reutilizables */
-@use "components/buttons";
+@use "components/carousel";
 @use "components/cards";
+@use "components/buttons";
+@use "components/accordion";
+@use "components/formulario";

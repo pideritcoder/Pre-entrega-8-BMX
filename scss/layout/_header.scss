@@ -1,9 +1,2 @@
-
-/* Encabezado del proyecto BMX */
-
-@use "../utilities/variables";
-
-/* Encabezado principal */
-header {
-    background-color: variables.$color-fondo;
-}
+/* Partial reservado para estilos propios del encabezado.
+   El CSS original no define estilos específicos para header. */

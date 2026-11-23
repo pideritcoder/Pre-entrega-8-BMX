@@ -1,17 +1,10 @@
-
-/* Estilos generales del proyecto BMX */
-
 @use "../utilities/variables";
-
-/* Configuración general */
 body {
     font-family: variables.$fuente-principal;
     background-color: variables.$color-blanco;
     color: variables.$color-texto;
 }
-
-/* Imágenes del contenido principal */
 main img {
-    width: 100%;
+    max-width: 100%;
     height: auto;
 }
