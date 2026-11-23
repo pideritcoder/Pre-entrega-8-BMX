@@ -1,0 +1,16 @@
+
+/* Botones del proyecto BMX */
+
+@use "../utilities/variables";
+
+/* Botones principales */
+.btn {
+    background-color: variables.$color-fondo;
+    color: variables.$color-blanco;
+
+    /* Efecto al pasar el cursor */
+    &:hover {
+        background-color: variables.$color-acento;
+        color: variables.$color-blanco;
+    }
+}

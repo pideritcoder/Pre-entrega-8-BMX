@@ -1,0 +1,29 @@
+
+/* Navegación del proyecto BMX */
+
+@use "../utilities/variables";
+
+/* Barra de navegación */
+.navbar {
+    background-color: variables.$color-fondo;
+
+    /* Nombre del sitio y enlaces */
+    &-brand,
+    .nav-link {
+        color: variables.$color-blanco;
+
+        &:hover {
+            color: variables.$color-acento;
+        }
+    }
+
+    /* Enlace de la página actual */
+    .nav-link.active {
+        color: variables.$color-acento;
+    }
+
+    /* Botón del menú móvil */
+    &-toggler {
+        background-color: variables.$color-blanco;
+    }
+}

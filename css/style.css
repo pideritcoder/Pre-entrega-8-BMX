@@ -1,159 +1,110 @@
+@charset "UTF-8";
+/* Entrega 7 - Arquitectura SCSS */
+/* Proyecto BMX - Libertad sobre ruedas */
+/* Utilidades */
+/* Variables generales del proyecto BMX */
+/* Colores */
+/* Tipografía */
+/* Espaciado */
+/* Mixins reutilizables del proyecto BMX */
+/* Centrar elementos con Flexbox */
+/* Estilos generales */
+/* Tipografía del proyecto BMX */
+/* Títulos principales */
+h1 {
+  color: #111111;
+  font-weight: 700;
+}
 
-/* ========================================
-   1. ESTILOS GENERALES
-======================================== */
+/* Párrafos */
+p {
+  line-height: 1.6;
+}
 
+/* Estilos generales del proyecto BMX */
+/* Configuración general */
 body {
-    font-family: "Roboto", sans-serif;
-    background-color: #ffffff;
-    color: #222222;
+  font-family: "Roboto", sans-serif;
+  background-color: #ffffff;
+  color: #222222;
 }
 
-/* ========================================
-   2. BARRA DE NAVEGACIÓN
-======================================== */
+/* Imágenes del contenido principal */
+main img {
+  width: 100%;
+  height: auto;
+}
 
+/* Estructura del sitio */
+/* Encabezado del proyecto BMX */
+/* Encabezado principal */
+header {
+  background-color: #111111;
+}
+
+/* Navegación del proyecto BMX */
+/* Barra de navegación */
 .navbar {
-    background-color: #111111;
+  background-color: #111111;
+  /* Nombre del sitio y enlaces */
 }
-
 .navbar-brand,
 .navbar .nav-link {
-    color: #ffffff;
+  color: #ffffff;
 }
-
 .navbar-brand:hover,
-.navbar .nav-link:hover,
-.navbar-brand:focus,
-.navbar .nav-link:focus {
-    color: #4da3ff;
+.navbar .nav-link:hover {
+  color: #4da3ff;
 }
-
+.navbar {
+  /* Enlace de la página actual */
+}
 .navbar .nav-link.active {
-    color: #4da3ff;
+  color: #4da3ff;
 }
-
+.navbar {
+  /* Botón del menú móvil */
+}
 .navbar-toggler {
-    background-color: #ffffff;
+  background-color: #ffffff;
 }
 
-/* ========================================
-   3. CONTENIDO PRINCIPAL
-======================================== */
-
-h1 {
-    color: #111111;
-    font-weight: 700;
-}
-
-h2,
-h3 {
-    color: #111111;
-    font-weight: 700;
-}
-
-p {
-    line-height: 1.6;
-}
-
-/* ========================================
-   4. IMÁGENES
-======================================== */
-
-main img {
-    max-width: 100%;
-    height: auto;
-}
-
-/* ========================================
-   5. CARRUSEL
-======================================== */
-
-.carousel-item img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-}
-
-.carousel-caption {
-    background-color: rgba(17, 17, 17, 0.75);
-    border-radius: 8px;
-    padding: 10px;
-}
-
-/* ========================================
-   6. TARJETAS
-======================================== */
-
-.card {
-    border: 1px solid #dddddd;
-    transition: transform 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-}
-
-.card-title {
-    color: #111111;
-    font-weight: 700;
-}
-
-/* ========================================
-   7. BOTONES
-======================================== */
-
-.btn-primary {
-    background-color: #111111;
-    border-color: #111111;
-}
-
-.btn-primary:hover,
-.btn-primary:focus {
-    background-color: #4da3ff;
-    border-color: #4da3ff;
-    color: #111111;
-}
-
-/* ========================================
-   8. ACORDEÓN
-======================================== */
-
-.accordion-button:not(.collapsed) {
-    background-color: #eaf4ff;
-    color: #111111;
-}
-
-.accordion-button:focus {
-    border-color: #4da3ff;
-    box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
-}
-
-/* ========================================
-   9. FORMULARIO
-======================================== */
-
-.form-control:focus,
-.form-select:focus {
-    border-color: #4da3ff;
-    box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
-}
-
-/* ========================================
-   10. PIE DE PÁGINA
-======================================== */
-
+/* Pie de página del proyecto BMX */
+/* Estilos del footer */
 footer {
-    background-color: #111111;
-    color: #ffffff;
+  background-color: #111111;
+  color: #ffffff;
 }
 
-/* ========================================
-   11. DISEÑO RESPONSIVE
-======================================== */
-
-@media (max-width: 767px) {
-    .carousel-item img {
-        height: 220px;
-    }
+/* Componentes reutilizables */
+/* Botones del proyecto BMX */
+/* Botones principales */
+.btn {
+  background-color: #111111;
+  color: #ffffff;
+  /* Efecto al pasar el cursor */
 }
+.btn:hover {
+  background-color: #4da3ff;
+  color: #ffffff;
+}
+
+/* Tarjetas del proyecto BMX */
+/* Tarjetas de contenido */
+.card {
+  background-color: #ffffff;
+  color: #222222;
+  /* Títulos de las tarjetas */
+}
+.card-title {
+  color: #111111;
+  font-weight: 700;
+}
+.card {
+  /* Textos de las tarjetas */
+}
+.card-text {
+  line-height: 1.6;
+}
+
+/*# sourceMappingURL=style.css.map */

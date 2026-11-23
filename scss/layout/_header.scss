@@ -1,0 +1,9 @@
+
+/* Encabezado del proyecto BMX */
+
+@use "../utilities/variables";
+
+/* Encabezado principal */
+header {
+    background-color: variables.$color-fondo;
+}
