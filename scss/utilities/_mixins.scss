@@ -1,9 +1,21 @@
 
-/* Mixins reutilizables del proyecto BMX */
+/* Tarjetas del proyecto BMX */
 
-/* Centrar elementos con Flexbox */
-@mixin centrar-flex {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+@use "../utilities/variables";
+
+/* Tarjetas de contenido */
+.card {
+    background-color: variables.$color-blanco;
+    color: variables.$color-texto;
+
+    /* Títulos de las tarjetas */
+    &-title {
+        color: variables.$color-fondo;
+        font-weight: 700;
+    }
+
+    /* Textos de las tarjetas */
+    &-text {
+        line-height: variables.$interlineado;
+    }
 }

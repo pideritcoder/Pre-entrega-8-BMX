@@ -4,13 +4,15 @@
 @use "../utilities/variables";
 
 /* Botones principales */
-.btn {
+.btn-primary {
     background-color: variables.$color-fondo;
     color: variables.$color-blanco;
+    border-color: variables.$color-fondo;
 
     /* Efecto al pasar el cursor */
     &:hover {
         background-color: variables.$color-acento;
         color: variables.$color-blanco;
+        border-color: variables.$color-acento;
     }
 }

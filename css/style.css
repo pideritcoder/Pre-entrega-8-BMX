@@ -6,8 +6,24 @@
 /* Colores */
 /* Tipografía */
 /* Espaciado */
-/* Mixins reutilizables del proyecto BMX */
-/* Centrar elementos con Flexbox */
+/* Tarjetas del proyecto BMX */
+/* Tarjetas de contenido */
+.card {
+  background-color: #ffffff;
+  color: #222222;
+  /* Títulos de las tarjetas */
+}
+.card-title {
+  color: #111111;
+  font-weight: 700;
+}
+.card {
+  /* Textos de las tarjetas */
+}
+.card-text {
+  line-height: 1.6;
+}
+
 /* Estilos generales */
 /* Tipografía del proyecto BMX */
 /* Títulos principales */
@@ -79,14 +95,16 @@ footer {
 /* Componentes reutilizables */
 /* Botones del proyecto BMX */
 /* Botones principales */
-.btn {
+.btn-primary {
   background-color: #111111;
   color: #ffffff;
+  border-color: #111111;
   /* Efecto al pasar el cursor */
 }
-.btn:hover {
+.btn-primary:hover {
   background-color: #4da3ff;
   color: #ffffff;
+  border-color: #4da3ff;
 }
 
 /* Tarjetas del proyecto BMX */
