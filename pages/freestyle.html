@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,13 +6,10 @@
     <meta name="description" content="Conoce el BMX Freestyle, sus modalidades Park, Street, Dirt y Flatland, y algunos trucos básicos.">
     <title>BMX | Freestyle</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="../css/style.css">
@@ -40,15 +36,19 @@
                         <li class="nav-item">
                             <a class="nav-link" href="../index.html">Inicio</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="historia.html">Historia</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="freestyle.html">Freestyle</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="race.html">Race</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="contacto.html">Contacto</a>
                         </li>
@@ -59,18 +59,20 @@
     </header>
 
     <!-- Contenido principal -->
-    <main class="container my-5">
+    <main class="container">
 
         <!-- Introducción -->
-        <section class="row align-items-center g-4 mb-5">
+        <section class="row align-items-center g-4 mb-5 introduccion-freestyle">
             <div class="col-12 col-md-6">
-                <h1>BMX Freestyle</h1>
+                <h1 class="animate__animated animate__fadeIn">BMX Freestyle</h1>
+
                 <p>
                     El BMX Freestyle combina creatividad,
                     equilibrio y habilidad. Los ciclistas
                     realizan trucos y saltos en rampas,
                     parques y espacios urbanos.
                 </p>
+
                 <p>
                     A diferencia del BMX Race, donde el objetivo
                     es llegar primero a la meta, el Freestyle
@@ -87,7 +89,7 @@
         </section>
 
         <!-- Modalidades -->
-        <section class="mb-5">
+        <section class="mb-5 modalidades">
             <h2 class="mb-4">Modalidades del BMX Freestyle</h2>
 
             <div class="row g-4">
@@ -154,6 +156,7 @@
         <!-- Trucos básicos -->
         <section class="mb-5">
             <h2 class="mb-4">Trucos básicos del BMX</h2>
+
             <p>
                 En BMX Freestyle existen diferentes trucos
                 que requieren práctica, coordinación y control.
@@ -173,6 +176,7 @@
                             Bunny Hop
                         </button>
                     </h3>
+
                     <div id="trucoUno"
                          class="accordion-collapse collapse show"
                          data-bs-parent="#accordionFreestyle">
@@ -195,6 +199,7 @@
                             Manual
                         </button>
                     </h3>
+
                     <div id="trucoDos"
                          class="accordion-collapse collapse"
                          data-bs-parent="#accordionFreestyle">
@@ -217,6 +222,7 @@
                             Barspin
                         </button>
                     </h3>
+
                     <div id="trucoTres"
                          class="accordion-collapse collapse"
                          data-bs-parent="#accordionFreestyle">
@@ -231,10 +237,96 @@
             </div>
         </section>
 
+        <section class="bloque-destacado">
+            <h2>Antes de aprender un truco</h2>
+
+            <p>
+                El progreso comienza con el control de la bicicleta.
+                Practica en un espacio permitido, con una superficie
+                adecuada y sin interferir con peatones. Aprende a
+                frenar y a mantener una posición estable antes de
+                intentar maniobras más complejas.
+            </p>
+
+            <p>
+                Revisa los neumáticos, los pedales y el estado
+                de la bicicleta. Utiliza casco y protecciones.
+                Si puedes, aprende junto a un instructor o
+                un ciclista experimentado.
+            </p>
+        </section>
+
+        <section class="video-bmx">
+            <figure>
+                <img src="../img/bmx-inicio.jpg"
+                     alt="Ciclista BMX"
+                     loading="lazy">
+                <figcaption>
+                    La práctica constante ayuda a desarrollar
+                    control y confianza.
+                </figcaption>
+            </figure>
+
+            <div>
+                <h2>Estilo y creatividad</h2>
+
+                <p>
+                    Una línea de Freestyle conecta varios movimientos
+                    en un recorrido. No se trata solo de la dificultad
+                    de un truco: también importan la fluidez, el control
+                    y la elección de obstáculos.
+                </p>
+
+                <p>
+                    Conocer diferentes modalidades permite encontrar
+                    un estilo que se adapte a tus intereses y al
+                    espacio donde practicas.
+                </p>
+
+                <a href="contacto.html" class="btn btn-primary">
+                    Comparte tu experiencia
+                </a>
+            </div>
+        </section>
+
+        <!-- Video BMX -->
+        <section class="mb-5">
+            <h2 class="mb-4">BMX Freestyle en acción</h2>
+
+            <div class="video-bmx">
+                <figure>
+                    <iframe
+                        src="https://www.youtube.com/embed/9B0RpT90SnQ?si=Sb3FIDSvxgP4C89M"
+                        title="BMX Freestyle en acción"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <figcaption>
+                        BMX Freestyle: técnica y estilo.
+                    </figcaption>
+                </figure>
+
+                <div>
+                    <h3>Creatividad sobre ruedas</h3>
+
+                    <p>
+                        Observa cómo el equilibrio, la técnica
+                        y la creatividad se combinan en el BMX
+                        Freestyle. Cada recorrido permite expresar
+                        un estilo propio mediante trucos y
+                        movimientos fluidos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Pie de página -->
-    <footer class="text-center py-4">
+    <footer>
         <p class="mb-0">BMX - Proyecto Desarrollo Web</p>
     </footer>
 

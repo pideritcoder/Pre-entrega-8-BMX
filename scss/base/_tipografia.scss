@@ -1,6 +1,14 @@
 @use "../utilities/variables";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
 h1, h2, h3 {
     color: variables.$color-fondo;
     font-weight: 700;
 }
+h1 { font-size: clamp(1.9rem, 4vw, 3rem); }
+h2 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
 p { line-height: variables.$interlineado; }
+.animate__animated { --animate-duration: 500ms; }
+@media (prefers-reduced-motion: reduce) {
+    .animate__animated { animation: none; }
+}

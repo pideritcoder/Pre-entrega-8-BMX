@@ -1,29 +1,108 @@
-@charset "UTF-8";
-/* Entrega 7 - Arquitectura SCSS | BMX */
+/* Entrega 8 - BMX */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
 /* Valores reutilizables */
-/* Mixin reutilizable disponible para el proyecto */
 h1, h2, h3 {
   color: #111111;
   font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 4vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
 }
 
 p {
   line-height: 1.6;
 }
 
+.animate__animated {
+  --animate-duration: 500ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated {
+    animation: none;
+  }
+}
 body {
   font-family: "Roboto", sans-serif;
   background-color: #ffffff;
   color: #222222;
+  overflow-wrap: break-word;
 }
 
+main {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
 main img {
   max-width: 100%;
   height: auto;
 }
+main section {
+  margin-bottom: 3rem;
+}
 
-/* Partial reservado para estilos propios del encabezado.
-   El CSS original no define estilos específicos para header. */
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  main {
+    padding-top: 3rem;
+  }
+}
+@media (min-width: 1024px) {
+  main {
+    padding-top: 4rem;
+  }
+}
+header {
+  border-bottom: 3px solid #4da3ff;
+}
+
+.portada {
+  padding: 1rem;
+  background: linear-gradient(120deg, #eaf4ff, #ffffff);
+  border-radius: 0.75rem;
+}
+
+.introduccion-historia {
+  border-left: 4px solid #4da3ff;
+  padding-left: 0.5rem;
+}
+
+.introduccion-freestyle img, .introduccion-race img, .introduccion-contacto img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .portada {
+    padding: 2rem;
+  }
+  .introduccion-freestyle > div:first-child {
+    order: 2;
+  }
+  .introduccion-contacto > div:first-child {
+    order: 2;
+  }
+}
+@media (min-width: 1024px) {
+  .portada {
+    padding: 3rem;
+  }
+}
 .navbar {
   background-color: #111111;
 }
@@ -47,38 +126,124 @@ main img {
 }
 
 footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: #111111;
   color: #ffffff;
+  padding: 2rem;
+  text-align: center;
 }
 
-/* Carrusel y ajuste responsive del CSS original */
 .carousel-item img {
   width: 100%;
-  height: 350px;
+  height: 240px;
   object-fit: cover;
 }
 
 .carousel-caption {
-  background-color: rgba(17, 17, 17, 0.75);
+  background-color: rgba(17, 17, 17, 0.8);
   border-radius: 8px;
-  padding: 10px;
+  padding: 0.5rem;
+}
+.carousel-caption h3 {
+  color: #fff;
+  font-size: 1.1rem;
+}
+.carousel-caption p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .carousel-item img {
-    height: 220px;
+    height: 340px;
   }
 }
-.card {
-  border: 1px solid #dddddd;
-  transition: transform 0.3s ease;
+@media (min-width: 1024px) {
+  .carousel-item img {
+    height: 420px;
+  }
 }
-.card:hover {
-  transform: translateY(-5px);
+.bloque-destacado, .card {
+  border: 1px solid #dddddd;
+  border-radius: 0.75rem;
+}
+
+.card {
+  transition: transform 300ms ease-out, box-shadow 300ms ease-out;
 }
 .card-title {
   color: #111111;
   font-weight: 700;
+}
+.card-img-top {
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  }
+}
+.bloque-destacado {
+  background-color: #f1f5f9;
+  padding: 2rem;
+}
+
+.video-bmx, .galeria-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.video-bmx img, .galeria-grid img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.cronologia .card {
+  border-left: 4px solid #4da3ff;
+}
+
+.recorrido .card {
+  border-top: 4px solid #4da3ff;
+}
+
+.modalidades .card {
+  background-color: #f1f5f9;
+}
+
+@media (min-width: 768px) {
+  .video-bmx, .galeria-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .bloque-destacado {
+    padding: 3rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+  .card:hover {
+    transform: none;
+  }
+}
+.video-bmx iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16/9;
+  border: 0;
+  border-radius: 0.75rem;
 }
 
 .btn-primary {
@@ -106,4 +271,26 @@ footer {
   box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
 }
 
-/*# sourceMappingURL=style.css.map */
+form {
+  background-color: #f1f5f9;
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.preguntas-bmx details {
+  padding: 1rem;
+  border-bottom: 1px solid #dddddd;
+}
+.preguntas-bmx details summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+.preguntas-bmx details p {
+  margin: 1rem 0 0;
+}
+
+@media (min-width: 768px) {
+  form {
+    padding: 2rem;
+  }
+}

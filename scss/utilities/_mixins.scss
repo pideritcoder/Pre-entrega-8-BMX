@@ -1,6 +1,5 @@
-/* Mixin reutilizable disponible para el proyecto */
-@mixin centrar-flex {
+@mixin centrar-flex($horizontal: center, $vertical: center) {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: $horizontal;
+    align-items: $vertical;
 }

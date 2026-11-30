@@ -1,10 +1,52 @@
 @use "../utilities/variables";
-.card {
+%panel {
     border: 1px solid variables.$color-borde-card;
-    transition: transform 0.3s ease;
-    &:hover { transform: translateY(-5px); }
-    &-title {
-        color: variables.$color-fondo;
-        font-weight: 700;
-    }
+    border-radius: variables.$radio;
+}
+.card {
+    @extend %panel;
+    transition: transform 300ms ease-out, box-shadow 300ms ease-out;
+    &-title { color: variables.$color-fondo; font-weight: 700; }
+    &-img-top { aspect-ratio: 16 / 10; object-fit: cover; }
+}
+@media (hover: hover) {
+    .card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); }
+}
+.bloque-destacado {
+    @extend %panel;
+    background-color: variables.$color-suave;
+    padding: variables.$espacio * 2;
+}
+.video-bmx, .galeria-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: variables.$espacio * 2;
+    align-items: center;
+}
+.video-bmx img, .galeria-grid img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: variables.$radio;
+}
+.cronologia .card { border-left: 4px solid variables.$color-acento; }
+.recorrido .card { border-top: 4px solid variables.$color-acento; }
+.modalidades .card { background-color: variables.$color-suave; }
+@media (min-width: 768px) {
+    .video-bmx, .galeria-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+    .bloque-destacado { padding: variables.$espacio * 3; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .card { transition: none; }
+    .card:hover { transform: none; }
+}
+.video-bmx iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: variables.$radio;
 }

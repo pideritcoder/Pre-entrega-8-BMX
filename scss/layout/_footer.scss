@@ -1,5 +1,9 @@
 @use "../utilities/variables";
+@use "../utilities/mixins";
 footer {
+    @include mixins.centrar-flex(center, center);
     background-color: variables.$color-fondo;
     color: variables.$color-blanco;
+    padding: variables.$espacio * 2;
+    text-align: center;
 }

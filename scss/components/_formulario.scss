@@ -4,3 +4,17 @@
     border-color: variables.$color-acento;
     box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
 }
+form {
+    background-color: variables.$color-suave;
+    padding: variables.$espacio;
+    border-radius: variables.$radio;
+}
+.preguntas-bmx details {
+    padding: variables.$espacio;
+    border-bottom: 1px solid variables.$color-borde-card;
+    summary { font-weight: 700; cursor: pointer; }
+    p { margin: variables.$espacio 0 0; }
+}
+@media (min-width: 768px) {
+    form { padding: variables.$espacio * 2; }
+}

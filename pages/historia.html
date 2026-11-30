@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,13 +6,10 @@
     <meta name="description" content="Descubre la historia del BMX, sus orígenes en California y su evolución hasta los Juegos Olímpicos.">
     <title>BMX | Historia</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="../css/style.css">
@@ -40,15 +36,19 @@
                         <li class="nav-item">
                             <a class="nav-link" href="../index.html">Inicio</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="historia.html">Historia</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="freestyle.html">Freestyle</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="race.html">Race</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="contacto.html">Contacto</a>
                         </li>
@@ -59,12 +59,13 @@
     </header>
 
     <!-- Contenido principal -->
-    <main class="container my-5">
+    <main class="container">
 
         <!-- Introducción -->
-        <section class="row align-items-center g-4 mb-5">
+        <section class="row align-items-center g-4 mb-5 introduccion-historia">
             <div class="col-12 col-md-6">
-                <h1>Historia del BMX</h1>
+                <h1 class="animate__animated animate__fadeIn">Historia del BMX</h1>
+
                 <p>
                     El BMX, abreviatura de Bicycle Motocross,
                     nació en California durante la década de 1970.
@@ -72,6 +73,7 @@
                     en bicicletas, inspirándose en las carreras
                     de motocross.
                 </p>
+
                 <p>
                     Con el paso de los años, este deporte
                     se expandió a distintos países y desarrolló
@@ -88,7 +90,7 @@
         </section>
 
         <!-- Línea de tiempo -->
-        <section class="mb-5">
+        <section class="mb-5 cronologia">
             <h2 class="mb-4">Evolución del BMX</h2>
 
             <div class="row g-4">
@@ -156,12 +158,14 @@
         <!-- BMX en la actualidad -->
         <section class="mb-5">
             <h2 class="mb-4">El BMX en la actualidad</h2>
+
             <p>
                 Actualmente, el BMX es practicado en todo el mundo.
                 Existen competencias profesionales, escuelas
                 deportivas y comunidades de ciclistas que
                 promueven este deporte.
             </p>
+
             <p>
                 Mientras BMX Race se enfoca en la velocidad
                 y la competencia, BMX Freestyle destaca
@@ -171,6 +175,7 @@
             </p>
 
             <div class="row g-4 mt-2">
+
                 <div class="col-12 col-md-6">
                     <article class="card h-100">
                         <div class="card-body">
@@ -202,13 +207,80 @@
                         </div>
                     </article>
                 </div>
+
             </div>
+        </section>
+
+        <section class="bloque-destacado">
+            <h2>De las pistas de tierra a la cultura urbana</h2>
+            <p>
+                La bicicleta pasó de ser una forma de imitar el motocross
+                a convertirse en una herramienta de expresión. Las
+                comunidades de ciclistas desarrollaron espacios de
+                encuentro, estilos propios y nuevas maneras de recorrer
+                la ciudad.
+            </p>
+            <p>
+                La expansión de los parques y las competencias permitió
+                que las disciplinas evolucionaran por caminos distintos.
+                Hoy, la historia del BMX se puede apreciar tanto en una
+                pista de carreras como en un parque de rampas.
+            </p>
+        </section>
+
+        <!-- Galería -->
+        <section class="galeria-bmx">
+            <h2>Dos caminos de una misma historia</h2>
+
+            <div class="galeria-grid">
+                <figure>
+                    <img src="../img/bmx-race.jpg"
+                         alt="BMX Race"
+                         loading="lazy">
+                    <figcaption>
+                        Race: la tradición de competir en circuitos.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="../img/bmx-freestyle.jpg"
+                         alt="BMX Freestyle"
+                         loading="lazy">
+                    <figcaption>
+                        Freestyle: la evolución hacia el estilo libre.
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Video BMX -->
+        <section class="video-bmx">
+            <div>
+                <h2>La historia del BMX en video</h2>
+                <p>
+                    Descubre los orígenes del BMX y su evolución
+                    hasta convertirse en un deporte reconocido
+                    internacionalmente.
+                </p>
+            </div>
+
+            <figure>
+                <iframe
+                    src="https://www.youtube.com/embed/0N3xR5R0VzU?si=fq1a2LnghydvHk8d"
+                    title="Historia del BMX"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                <figcaption>Orígenes y evolución del BMX.</figcaption>
+            </figure>
         </section>
 
     </main>
 
     <!-- Pie de página -->
-    <footer class="text-center py-4">
+    <footer>
         <p class="mb-0">BMX - Proyecto Desarrollo Web</p>
     </footer>
 

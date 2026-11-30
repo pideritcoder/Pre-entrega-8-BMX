@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,13 +6,10 @@
     <meta name="description" content="Conoce el BMX, su historia y sus disciplinas Freestyle y Race.">
     <title>BMX | Inicio</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="css/style.css">
@@ -40,15 +36,19 @@
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="pages/historia.html">Historia</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="pages/freestyle.html">Freestyle</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="pages/race.html">Race</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="pages/contacto.html">Contacto</a>
                         </li>
@@ -59,12 +59,12 @@
     </header>
 
     <!-- Contenido principal -->
-    <main class="container my-5">
+    <main class="container">
 
         <!-- Introducción -->
-        <section class="row align-items-center g-4 mb-5">
+        <section class="row align-items-center g-4 mb-5 portada">
             <div class="col-12 col-md-6">
-                <h1>BMX: Libertad sobre ruedas</h1>
+                <h1 class="animate__animated animate__fadeIn">BMX: Libertad sobre ruedas</h1>
                 <p>
                     El BMX es un deporte que combina velocidad,
                     creatividad y cultura urbana. Nació como una
@@ -89,8 +89,7 @@
         <section class="mb-5">
             <h2 class="mb-4">Descubre el mundo del BMX</h2>
 
-            <div id="carouselBMX" class="carousel slide"
-                 data-bs-ride="carousel">
+            <div id="carouselBMX" class="carousel slide">
 
                 <div class="carousel-indicators">
                     <button type="button"
@@ -229,10 +228,36 @@
             </div>
         </section>
 
+        <section class="bloque-destacado">
+            <h2>Una bicicleta, dos formas de vivir el deporte</h2>
+            <p>En una pista de Race, la atención está en el recorrido, la salida y las curvas. En Freestyle, cada obstáculo ofrece una oportunidad para crear una línea propia. Ambas modalidades comparten la necesidad de controlar la bicicleta y progresar con paciencia.</p>
+            <p>Si estás comenzando, visita un espacio habilitado, observa a otros ciclistas y practica primero el equilibrio y el frenado. Usa casco y protecciones adecuadas. No necesitas dominar saltos para disfrutar del BMX.</p>
+        </section>
+
+        <!-- Video BMX -->
+        <section class="video-bmx">
+            <div>
+                <h2>BMX en movimiento</h2>
+                <p>Observa cómo los ciclistas enlazan curvas y saltos, mantienen el equilibrio y adaptan su velocidad al terreno. Los videos son una buena manera de conocer las diferencias entre Race y Freestyle.</p>
+            </div>
+
+            <figure>
+                <iframe
+                    src="https://www.youtube.com/embed/UbtaG0gMSyQ?si=dK5Ekh33CUaX8bs3"
+                    title="BMX en movimiento"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                <figcaption>BMX: creatividad, técnica y libertad.</figcaption>
+            </figure>
+        </section>
+
     </main>
 
     <!-- Pie de página -->
-    <footer class="text-center py-4">
+    <footer>
         <p class="mb-0">BMX - Proyecto Desarrollo Web</p>
     </footer>
 

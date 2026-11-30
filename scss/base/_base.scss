@@ -3,8 +3,22 @@ body {
     font-family: variables.$fuente-principal;
     background-color: variables.$color-blanco;
     color: variables.$color-texto;
+    overflow-wrap: break-word;
 }
-main img {
-    max-width: 100%;
-    height: auto;
+main {
+    padding-top: variables.$espacio * 2;
+    padding-bottom: variables.$espacio * 2;
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    section { margin-bottom: variables.$espacio * 3; }
+}
+figure { margin: 0; }
+figcaption { margin-top: 0.5rem; color: #475569; font-size: 0.9rem; }
+@media (min-width: 768px) {
+    main { padding-top: variables.$espacio * 3; }
+}
+@media (min-width: 1024px) {
+    main { padding-top: variables.$espacio * 4; }
 }

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,13 +6,10 @@
     <meta name="description" content="Conoce el BMX Race, sus pistas, competencias y equipamiento.">
     <title>BMX | Race</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="../css/style.css">
@@ -40,15 +36,19 @@
                         <li class="nav-item">
                             <a class="nav-link" href="../index.html">Inicio</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="historia.html">Historia</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="freestyle.html">Freestyle</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="race.html">Race</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="nav-link" href="contacto.html">Contacto</a>
                         </li>
@@ -59,18 +59,20 @@
     </header>
 
     <!-- Contenido principal -->
-    <main class="container my-5">
+    <main class="container">
 
         <!-- Introducción -->
-        <section class="row align-items-center g-4 mb-5">
+        <section class="row align-items-center g-4 mb-5 introduccion-race">
             <div class="col-12 col-md-6">
-                <h1>BMX Race</h1>
+                <h1 class="animate__animated animate__fadeIn">BMX Race</h1>
+
                 <p>
                     El BMX Race es una disciplina de velocidad
                     donde los ciclistas compiten en pistas
                     con saltos, curvas y obstáculos.
                     El objetivo es llegar primero a la meta.
                 </p>
+
                 <p>
                     Esta modalidad combina velocidad, técnica
                     y concentración. Los corredores deben
@@ -87,10 +89,11 @@
         </section>
 
         <!-- Características -->
-        <section class="mb-5">
+        <section class="mb-5 recorrido">
             <h2 class="mb-4">¿Cómo funciona una carrera?</h2>
 
             <div class="row g-4">
+
                 <div class="col-12 col-md-4">
                     <article class="card h-100">
                         <div class="card-body">
@@ -131,12 +134,14 @@
                         </div>
                     </article>
                 </div>
+
             </div>
         </section>
 
         <!-- Equipamiento -->
         <section class="mb-5">
             <h2 class="mb-4">Equipamiento para BMX Race</h2>
+
             <p>
                 Para practicar BMX Race es importante contar
                 con una bicicleta adecuada y elementos de
@@ -156,6 +161,7 @@
                             Bicicleta BMX Race
                         </button>
                     </h3>
+
                     <div id="equipoUno"
                          class="accordion-collapse collapse show"
                          data-bs-parent="#accordionRace">
@@ -177,6 +183,7 @@
                             Casco y protecciones
                         </button>
                     </h3>
+
                     <div id="equipoDos"
                          class="accordion-collapse collapse"
                          data-bs-parent="#accordionRace">
@@ -199,6 +206,7 @@
                             Ropa y calzado
                         </button>
                     </h3>
+
                     <div id="equipoTres"
                          class="accordion-collapse collapse"
                          data-bs-parent="#accordionRace">
@@ -214,10 +222,94 @@
             </div>
         </section>
 
+        <section class="bloque-destacado">
+            <h2>Cómo leer una pista</h2>
+
+            <p>
+                Antes de competir, conviene conocer el recorrido:
+                dónde están las curvas, los cambios de pendiente
+                y las zonas de frenado. Cada circuito exige
+                adaptar el ritmo a sus características.
+            </p>
+
+            <p>
+                La técnica y el control son tan importantes
+                como la velocidad. Los principiantes deben
+                avanzar gradualmente, practicar con supervisión
+                y respetar las reglas del recinto.
+            </p>
+        </section>
+
+        <section class="video-bmx">
+            <div>
+                <h2>Preparación para una jornada de Race</h2>
+
+                <p>
+                    Una sesión incluye calentamiento,
+                    reconocimiento de la pista y descansos.
+                    Comprueba el estado de la bicicleta y
+                    lleva agua y protecciones.
+                </p>
+
+                <ul>
+                    <li>Revisa frenos y neumáticos.</li>
+                    <li>Utiliza casco integral y guantes adecuados.</li>
+                    <li>Respeta las indicaciones de los responsables de la pista.</li>
+                </ul>
+
+                <a class="btn btn-primary" href="historia.html">
+                    Conoce los orígenes del Race
+                </a>
+            </div>
+
+            <figure>
+                <img src="../img/bmx-historia.jpg"
+                     alt="Imagen de la historia del BMX"
+                     loading="lazy">
+                <figcaption>
+                    Las carreras en tierra forman parte
+                    de los orígenes del deporte.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Video BMX -->
+        <section class="mb-5">
+            <h2 class="mb-4">BMX Race en Alemania 2012</h2>
+
+            <div class="video-bmx">
+                <figure>
+                    <iframe
+                        src="https://www.youtube.com/embed/68AoFwMCwT4?start=42"
+                        title="BMX Race en Alemania 2012"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <figcaption>
+                        BMX Race: velocidad y técnica.
+                    </figcaption>
+                </figure>
+
+                <div>
+                    <h3>Velocidad y competencia</h3>
+
+                    <p>
+                        Observa cómo los corredores combinan
+                        velocidad, equilibrio y técnica para
+                        superar los obstáculos y las curvas
+                        de una pista de BMX Race.
+                    </p>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Pie de página -->
-    <footer class="text-center py-4">
+    <footer>
         <p class="mb-0">BMX - Proyecto Desarrollo Web</p>
     </footer>
 
